@@ -1,3 +1,3 @@
 # Table of contents
 
-[[Backend routes]]
+* [[Backend routes]]
