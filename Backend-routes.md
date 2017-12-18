@@ -5,9 +5,8 @@
 
 ## Recruiter
 
+* __GET__ `/imp/api/candidates` : the list of all recruiters
 * __GET__ `/imp/api/recruiter/{id}` : one recruiter
-
-* __GET__ `/imp/api/recruiter/{id}/posts` : the list of posts created by a recruiter identified by id
 
 ## Post
 
