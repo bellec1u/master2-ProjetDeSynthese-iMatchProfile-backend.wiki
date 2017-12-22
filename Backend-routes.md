@@ -5,13 +5,13 @@
 
 ## Recruiter
 
-* __GET__ `/imp/api/candidates` : the list of all recruiters
+* __GET__ `/imp/api/recruiter` : the list of all recruiters
 * __GET__ `/imp/api/recruiter/{id}` : one recruiter
+* __POST__ `/imp/api/recruiter/{id}/post` : add one post
 
 ## Post
 
 * __GET__ `/imp/api/posts` : the list of all posts
 * __GET__ `/imp/api/posts/{id}` : one post identified by id
-* __POST__ `/imp/api/posts` : create one post
 * __PUT__ `/imp/api/posts/{id}` : update one post
 * __DELETE__ `/imp/api/posts/{id}` : delete one post
