@@ -1,6 +1,6 @@
 ## Authentication
 
-* __POST__ `/imp/api/login` : get an authentication token after providing proper credentials
+* __POST__ `/imp/api/login` : authentication token after providing proper credentials
 
 ## Candidate
 
