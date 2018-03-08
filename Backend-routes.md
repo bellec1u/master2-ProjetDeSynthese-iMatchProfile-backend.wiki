@@ -1,3 +1,7 @@
+## Authentication
+
+* __POST__ `/imp/api/login` : get an authentication token after providing proper credentials
+
 ## Candidate
 
 * __GET__ `/imp/api/candidates` : the list of all candidates
@@ -38,3 +42,8 @@
 * __GET__ `/imp/api/conversations/forUser/{id}` : all conversations availables for an user identified by id
 * __POST__ `/imp/api/conversations/{id1}/{id2}` : create a new message from user id1 to user id2
 * __POST__ `/imp/api/conversations/{idUser}/ownerOf/{idPost}` : create a new message from user idUser and the owner of the post idPost
+
+## Notifications
+
+* __GET__ `/imp/api/notifications/user/{id}` : 
+* __PUT__ `/imp/api/notifications/{id}` : 
