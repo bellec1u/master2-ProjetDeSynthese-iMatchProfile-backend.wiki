@@ -25,11 +25,12 @@
 
 * __GET__ `/imp/api/posts` : the list of all posts
 * __GET__ `/imp/api/posts/{id}` : one post identified by id
-* __GET__ `/imp/api/posts/{id}/bySkills` : 
-* __GET__ `/imp/api/posts/{id}/candidatebyMandatorySkills` : 
-* __GET__ `/imp/api/posts/{id}/associatedCandidate` : 
-* __GET__ `/imp/api/posts/{id}/isMyPost` : 
-* __POST__ `/imp/api/posts/{id}/associatedOneCandidate` : 
+* __GET__ `/imp/api/posts/{id}/matchings` : **récupérer  les matchings : candidat avec pourcentage**
+* __GET__ `/imp/api/posts/{id}/candidateByMandatorySkills` : **retourne les candidats qui ont tous les skills obli**
+* __GET__ `/imp/api/posts/{id}/associatedCandidate` : **liste des candidats associé a un poste**
+* __GET__ `/imp/api/posts/{id}/isMyPost` : **permet de savoir si le poste regarder appartient au recruteur co**
+* __POST__ `/imp/api/posts/{id}/associatedOneCandidate` : **permet d'associer un candidat a un post**
+             **param : id du candidat**
 * __PUT__ `/imp/api/posts/{id}` : update one post
 * __DELETE__ `/imp/api/posts/{id}` : delete one post
 
