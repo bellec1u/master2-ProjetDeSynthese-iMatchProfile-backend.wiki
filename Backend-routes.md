@@ -7,7 +7,7 @@
 * __GET__ `/imp/api/candidates` : the list of all candidates
 * __GET__ `/imp/api/candidates/{id}` : one candidate identified by id
 * __GET__ `/imp/api/candidates/{id}/offers` : 
-* __POST__ `/imp/api/candidates/{id}` : 
+* __POST__ `/imp/api/candidates` : 
 * __PUT__ `/imp/api/candidates/{id}` :
 * __PUT__ `/imp/api/candidates/{id}/offers` :
 * __DELETE__ `/imp/api/candidates/{id}` :
